@@ -1,0 +1,142 @@
+<html>
+    <head>
+        <title>Experiment no_21</title>
+        <style>
+            body
+            {
+            
+                background-image: url('https://i.pinimg.com/474x/c8/f7/bd/c8f7bdd3e52c315dafb9641f92672498.jpg');
+                background-repeat: no-repeat;
+                background-size: cover;
+                display: flex;
+                justify-content: center;
+                font-family: 'Segoe UI';
+                color: #000000;
+                font-size: 18px;
+            }
+            .main
+            {
+                border: none;
+                border: 0.1px solid rgb(189, 184, 184);
+                background: linear-gradient(rgb(79, 78, 79), rgb(151, 150, 151), rgb(86, 85, 86));
+                box-shadow: 3px 8px 9px rgb(123, 122, 122);
+                backdrop-filter: blur(1px);
+                border-radius: 8px;
+                margin-left: 5%;
+                margin-right: 5%;
+                margin-top: 2%;
+                margin-bottom: 2%;
+                width: 32%;
+                padding: 30px;
+            }
+            h4
+            {
+                text-align: center;
+                margin-top: 2px;
+                margin-bottom: 30px;
+            }
+            input[type=text],
+            input[type=tel],input[type=checkbox],
+            input[type=date],input[type=email],input[type=radio]
+            {
+                width: 90%;
+                padding: 15px;
+                font-size: 20px;
+                border: none;
+                border-radius: 28px;
+                color: rgb(2, 2, 2);
+            }
+            textarea
+            {
+                background: transparent;
+                border: 2px solid #000000;
+            }
+            label
+            {
+                font-size: 22px;
+            }
+            .gender
+            {
+                display: flex;
+                align-items: center;
+                gap: 1px;
+            }
+            .course{
+                margin-right: 5px;
+                width: auto;
+                display: flex;
+                text-align: left;
+            }
+            button
+            {
+                border-radius: 24px;
+                border: none;
+                box-shadow: 8px 8px 8px black;
+                background-color: rgb(68, 66, 66);
+                padding: 10px 50px;
+                color: white;
+                font-size: 30px;
+                cursor: pointer;
+            }
+            .but
+            {
+                display: flex;
+                grid-gap: 260px;
+            }
+            button:hover
+            {
+                background-color: #333333;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="main">
+            <h4>Students Registration</h4>
+            <form>
+            <label>Name<br><input type="text" placeholder="Enter your Full Name" required></label><br>
+            <label>Mobile number<br><input type="tel" placeholder="123-456-7890"required></label><br>
+            <label>Email <br><input type="email" placeholder="xyz@gmail.com"></label> <br> 
+            <label>Date of birth<br><input type="date"></label><br>
+
+            <div class="gender">
+                <h3>Gender</h3>
+                <input type="radio" name="gender">Male
+                <input type="radio" name="gender">Female
+            </div>
+
+            <select required>
+                <option>Select Blood Group</option>
+                <option>A</option>
+                <option>AB</option>
+                <option>O</option>
+                <option>B</option>
+            </select><br><br>
+
+            <select required>
+                <option>Select Department</option>
+                <option>CM</option>
+                <option>ENTC</option>
+                <option>IT</option>
+                <option>ME</option>
+            </select><br><br>
+
+            <label>Course</label>
+            <div class="course">
+                <input type="checkbox" class="">C
+                <input type="checkbox" class="">C++
+                <input type="checkbox" class="">Java
+                <input type="checkbox" class="">Html
+                <input type="checkbox" class="">Python
+            </div><br>
+
+            
+            <label>Address</label><br>
+            <textarea row="2" placeholder="Enter your Address"></textarea><br><br>
+            <div class="but">
+                <button type="reset">Reset</button>
+                <button type="submit">Submit</button>
+            </div>
+            </form>
+        </div>
+    </body>
+</html>
